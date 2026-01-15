@@ -1,3 +1,12 @@
+import ProductList from "../../ProductList/ProductList";
+
+
+
 export default function Home() {
-  return <div>Home</div>;
+  return (
+    <div>
+      <ProductList />
+      
+    </div>
+  );
 }
